@@ -1,0 +1,13 @@
+{
+  "name": "neon-pinball",
+  "productName": "Neon Pinball",
+  "version": "1.0.0",
+  "description": "Néon Pinball - jeu de pinball",
+  "main": "main.js",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "build-win": "npx @electron/packager . \"Neon Pinball\" --platform=win32 --arch=x64 --out=dist --overwrite --ignore=dist"
+  },
+  "devDependencies": { "electron": "33.2.1" }
+}
